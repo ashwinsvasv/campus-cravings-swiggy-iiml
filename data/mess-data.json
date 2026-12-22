@@ -1,0 +1,130 @@
+{
+ "note": "Bills are real Swiggy app bills near IIM Lucknow, 21 Dec 2026, without Swiggy One or coupons. 'joined', votes, friends' names, earlier mess-bill lines and the mess's bill statement are examples.",
+ "picks": [
+  {
+   "id": "p1",
+   "name": "Chicken Biryani",
+   "restaurant": "Bikkgane Biryani",
+   "short": "Bikkgane",
+   "restaurantId": "368396",
+   "area": "Aliganj",
+   "km": 7.3,
+   "restRating": "4.3",
+   "veg": false,
+   "img": "img/sw1.jpg",
+   "aloneBill": 429,
+   "bulkBill": 6883,
+   "joined": 14,
+   "tonight": true
+  },
+  {
+   "id": "p2",
+   "name": "Chicken Zinger Burger",
+   "restaurant": "KFC",
+   "short": "KFC",
+   "restaurantId": "1295879",
+   "area": "Prominent Mall",
+   "km": 6.8,
+   "restRating": "4.1",
+   "veg": false,
+   "img": "img/zinger.svg",
+   "aloneBill": 380,
+   "bulkBill": 5323,
+   "joined": 17,
+   "tonight": true
+  },
+  {
+   "id": "p3",
+   "name": "Veg Hakka Noodles",
+   "restaurant": "Chinese Wok",
+   "short": "Chinese Wok",
+   "veg": true,
+   "img": "img/sw7.jpg",
+   "aloneBill": 293,
+   "bulkBill": 4293
+  }
+ ],
+ "friends": [
+  "Aarav",
+  "Diya",
+  "Kabir",
+  "Meera"
+ ],
+ "popup": {
+  "restaurants": [
+   {
+    "id": "r1",
+    "name": "Pista House",
+    "dish": "Zafrani Chicken Biryani",
+    "km": 16,
+    "alone": 481,
+    "img": "img/sw1.jpg",
+    "votes": 46
+   },
+   {
+    "id": "r2",
+    "name": "Curry Leaf",
+    "dish": "Podi Idli",
+    "km": 10.9,
+    "alone": 450,
+    "icon": 7,
+    "votes": 38
+   },
+   {
+    "id": "r3",
+    "name": "The Hazelnut Factory",
+    "dish": "Pink Sauce Pasta",
+    "km": 7.4,
+    "alone": 599,
+    "icon": 18,
+    "votes": 29
+   }
+  ]
+ },
+ "bill": {
+  "month": "December 2026",
+  "closes": "31 Dec",
+  "history": [
+   {
+    "date": "9 Dec",
+    "what": "1 × Chicken Zinger Burger",
+    "from": "KFC, Swiggy's Pick",
+    "amt": 286
+   },
+   {
+    "date": "13 Dec",
+    "what": "1 × Paneer Paratha, 1 × Banana Shake",
+    "from": "Annapoorna mess",
+    "amt": 105
+   },
+   {
+    "date": "17 Dec",
+    "what": "1 × Veg Hakka Noodles",
+    "from": "Chinese Wok, Swiggy's Pick",
+    "amt": 235
+   }
+  ],
+  "statement": [
+   {
+    "name": "Aarav S.",
+    "hostel": "H11",
+    "amt": 1240
+   },
+   {
+    "name": "Ishita R.",
+    "hostel": "H2",
+    "amt": 862
+   },
+   {
+    "name": "Rohan M.",
+    "hostel": "H8",
+    "amt": 1418
+   },
+   {
+    "name": "Sneha K.",
+    "hostel": "H13",
+    "amt": 655
+   }
+  ]
+ }
+}

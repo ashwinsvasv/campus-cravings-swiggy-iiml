@@ -1,0 +1,407 @@
+{
+ "source": "swiggy-mcp",
+ "capturedAt": "2026-12-20T18:07:52.518Z",
+ "campus": {
+  "name": "IIM Lucknow",
+  "hostel": "H17",
+  "address": "IIM Lucknow, Prabandh Nagar"
+ },
+ "nightMess": {
+  "open": "11:00 PM",
+  "close": "3:00 AM",
+  "runEveryMin": 30,
+  "nextRun": "11:30 PM",
+  "hotspots": [
+   "H13/17/18",
+   "H11/12",
+   "H15/16",
+   "H1–2",
+   "H5–8"
+  ],
+  "menu": [
+   {
+    "id": "nm1",
+    "name": "Aloo Paratha",
+    "price": 47.25,
+    "veg": true,
+    "cat": "Paratha",
+    "icon": 2
+   },
+   {
+    "id": "nm2",
+    "name": "Paneer Paratha",
+    "price": 63,
+    "veg": true,
+    "cat": "Paratha",
+    "icon": 2
+   },
+   {
+    "id": "nm3",
+    "name": "Aloo Pyaaz Paratha",
+    "price": 52.5,
+    "veg": true,
+    "cat": "Paratha",
+    "icon": 2
+   },
+   {
+    "id": "nm4",
+    "name": "Egg Bhurji",
+    "price": 15.75,
+    "veg": "egg",
+    "cat": "Egg",
+    "icon": 10
+   },
+   {
+    "id": "nm5",
+    "name": "Egg Omelette",
+    "price": 15.75,
+    "veg": "egg",
+    "cat": "Egg",
+    "icon": 10
+   },
+   {
+    "id": "nm6",
+    "name": "Double Egg Cheese Omelette",
+    "price": 42,
+    "veg": "egg",
+    "cat": "Egg",
+    "icon": 10
+   },
+   {
+    "id": "nm7",
+    "name": "Cold Coffee",
+    "price": 57.75,
+    "veg": true,
+    "cat": "Juice & shakes",
+    "icon": 7
+   },
+   {
+    "id": "nm8",
+    "name": "Banana Shake",
+    "price": 42,
+    "veg": true,
+    "cat": "Juice & shakes",
+    "icon": 31
+   },
+   {
+    "id": "nm9",
+    "name": "Mosambi Juice",
+    "price": 52.5,
+    "veg": true,
+    "cat": "Juice & shakes",
+    "icon": 31
+   }
+  ],
+  "menuSource": "Night Mess / Paid Counter menu, Dec 2026 (prices include 5% GST)",
+  "examWeek": false
+ },
+ "swiggyDishes": [
+  {
+   "id": "sw1",
+   "name": "Chicken Biryani",
+   "restaurant": "Comfort Kitchen",
+   "price": 180,
+   "veg": false,
+   "cuisine": "Biryani",
+   "slots": [
+    "night",
+    "lunch"
+   ],
+   "icon": 21,
+   "query": "chicken biryani",
+   "area": "Aliganj",
+   "eta": "25-30 MINS",
+   "km": 4.2,
+   "rating": "4.8",
+   "restRating": "3.8",
+   "bestseller": true,
+   "directIsReal": false,
+   "mcp": {
+    "itemId": "206874656",
+    "restaurantId": "1301895"
+   }
+  },
+  {
+   "id": "sw2",
+   "name": "Thepla With Chutney 2pcs",
+   "restaurant": "The Healthy Stop",
+   "price": 129,
+   "veg": true,
+   "cuisine": "Gujarati",
+   "slots": [
+    "lunch",
+    "night"
+   ],
+   "icon": 24,
+   "query": "thepla",
+   "area": "Mahanagar",
+   "eta": "40-45 MINS",
+   "km": 9.4,
+   "rating": "4.1",
+   "restRating": "4.4",
+   "bestseller": false,
+   "directIsReal": false,
+   "mcp": {
+    "itemId": "106758701",
+    "restaurantId": "66740"
+   }
+  },
+  {
+   "id": "sw3",
+   "name": "Masala Dosa",
+   "restaurant": "Aditya Restaurant And Cafe",
+   "price": 170,
+   "veg": true,
+   "cuisine": "South Indian",
+   "slots": [
+    "lunch",
+    "night"
+   ],
+   "icon": 36,
+   "query": "masala dosa",
+   "area": "Aliganj",
+   "eta": "35-40 MINS",
+   "km": 6.1,
+   "rating": "3.9",
+   "restRating": "4.0",
+   "bestseller": true,
+   "directIsReal": false,
+   "mcp": {
+    "itemId": "190712829",
+    "restaurantId": "1091336"
+   }
+  },
+  {
+   "id": "sw4",
+   "name": "Pav Bhaji",
+   "restaurant": "Chalo Khayein",
+   "price": 99,
+   "veg": true,
+   "cuisine": "Maharashtrian",
+   "slots": [
+    "lunch"
+   ],
+   "icon": 7,
+   "query": "pav bhaji",
+   "area": "Aliganj",
+   "eta": "55-65 MINS",
+   "km": 7,
+   "rating": "5.0",
+   "restRating": "4.6",
+   "bestseller": true,
+   "directIsReal": false,
+   "mcp": {
+    "itemId": "208120380",
+    "restaurantId": "1424908"
+   }
+  },
+  {
+   "id": "sw5",
+   "name": "Litti Chokha Nakdawa Dal Desi Ghee",
+   "restaurant": "Manish Veg",
+   "price": 199,
+   "veg": true,
+   "cuisine": "Rajasthani",
+   "slots": [
+    "lunch"
+   ],
+   "icon": 2,
+   "query": "litti chokha",
+   "area": "Aliganj",
+   "eta": "35-40 MINS",
+   "km": 6.8,
+   "bestseller": false,
+   "directIsReal": false,
+   "mcp": {
+    "itemId": "191254081",
+    "restaurantId": "1292787"
+   }
+  },
+  {
+   "id": "sw6",
+   "name": "Belgian Dark Chocolate Waffle",
+   "restaurant": "Uncle Peter's Pancakes",
+   "price": 205,
+   "veg": true,
+   "cuisine": "Desserts",
+   "slots": [
+    "night"
+   ],
+   "icon": 16,
+   "query": "waffle",
+   "area": "Aliganj",
+   "eta": "35-40 MINS",
+   "km": 7,
+   "rating": "4.7",
+   "restRating": "4.1",
+   "bestseller": true,
+   "directIsReal": false,
+   "mcp": {
+    "itemId": "169068265",
+    "restaurantId": "893709"
+   }
+  },
+  {
+   "id": "sw7",
+   "name": "Chilli Garlic Noodles",
+   "restaurant": "Food Paradise",
+   "price": 215,
+   "veg": true,
+   "cuisine": "Chinese",
+   "slots": [
+    "night"
+   ],
+   "icon": 18,
+   "query": "chilli noodles",
+   "area": "Aliganj",
+   "eta": "40-45 MINS",
+   "km": 4.3,
+   "rating": "4.3",
+   "restRating": "3.7",
+   "bestseller": false,
+   "directIsReal": false,
+   "mcp": {
+    "itemId": "191175573",
+    "restaurantId": "70124"
+   }
+  },
+  {
+   "id": "sw8",
+   "name": "Rajma Chawal",
+   "restaurant": "Neelam's Kitchen",
+   "price": 158,
+   "veg": true,
+   "cuisine": "North Indian",
+   "slots": [
+    "lunch",
+    "night"
+   ],
+   "icon": 22,
+   "query": "rajma chawal",
+   "area": "Khurram Nagar",
+   "eta": "60-70 MINS",
+   "km": 11.4,
+   "restRating": "3.6",
+   "bestseller": false,
+   "directIsReal": false,
+   "mcp": {
+    "itemId": "119710968",
+    "restaurantId": "451822"
+   }
+  }
+ ],
+ "instamart": [
+  {
+   "id": "im1",
+   "name": "NOICE Chocolate Chip Whey Protein Bar (40 g)",
+   "price": 69,
+   "eta": 7,
+   "icon": 24,
+   "query": "protein bar",
+   "mrp": 89,
+   "mcp": {
+    "spinId": "689X2GOAAV"
+   }
+  },
+  {
+   "id": "im2",
+   "name": "MAGGI 2-Minute Instant Noodles (70 g x 4)",
+   "price": 60,
+   "eta": 7,
+   "icon": 18,
+   "query": "instant noodles",
+   "mrp": 60,
+   "mcp": {
+    "spinId": "G1HFGK5JBT"
+   }
+  },
+  {
+   "id": "im3",
+   "name": "NOICE Salted Tapioca Chips (50 g x 4)",
+   "price": 112,
+   "eta": 7,
+   "icon": 17,
+   "query": "chips",
+   "mrp": 220,
+   "mcp": {
+    "spinId": "HXCQC9ILI9"
+   }
+  },
+  {
+   "id": "im4",
+   "name": "Nescafé Ready to Drink Cold Coffee Can (170 ml x 3)",
+   "price": 118,
+   "eta": 7,
+   "icon": 31,
+   "query": "cold coffee",
+   "mrp": 150,
+   "mcp": {
+    "spinId": "0XAYQ3RHDP"
+   }
+  },
+  {
+   "id": "im5",
+   "name": "Robusta Banana (4 Pieces x 2)",
+   "price": 106,
+   "eta": 7,
+   "icon": 34,
+   "query": "banana",
+   "mrp": 148,
+   "mcp": {
+    "spinId": "SM49O0BFUJ"
+   }
+  }
+ ],
+ "legends": [
+  {
+   "dishId": "sw1",
+   "why": "Biryani was the most-ordered dish in our campus survey (34%)"
+  },
+  {
+   "dishId": "sw6",
+   "why": "Desserts came second in our survey"
+  },
+  {
+   "dishId": "sw3",
+   "why": "Dosa is one of the home dishes students miss most"
+  }
+ ],
+ "vote": [
+  {
+   "id": "v1",
+   "name": "Ghee Roast Dosa",
+   "votes": 41
+  },
+  {
+   "id": "v2",
+   "name": "Chole Bhature",
+   "votes": 37
+  },
+  {
+   "id": "v3",
+   "name": "Litti Chokha",
+   "votes": 22
+  },
+  {
+   "id": "v4",
+   "name": "Appam with Stew",
+   "votes": 19
+  }
+ ],
+ "rescue": [
+  {
+   "id": "rs1",
+   "dishId": "sw1",
+   "reason": "Cancelled before the 11:30 run",
+   "minutesLeft": 12,
+   "discountPct": 40
+  },
+  {
+   "id": "rs2",
+   "dishId": "sw7",
+   "reason": "Not collected from the counter",
+   "minutesLeft": 7,
+   "discountPct": 50
+  }
+ ]
+}

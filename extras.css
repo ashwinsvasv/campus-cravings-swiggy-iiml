@@ -1,0 +1,112 @@
+/* Hunger Router "Picked for you", ClassSync screens, data-origin badges */
+.mode-pill.cached{background:#EEF2FB;color:var(--blue)}
+.avatar{text-decoration:none}
+
+/* Picked for you (home) */
+.fy .fy-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}
+.fy .fy-h h3{margin:0}
+.fy .fy-h small{display:block;color:var(--mute);font-size:.82rem;margin-top:3px;line-height:1.35}
+.fy .fy-h .link{flex:none;font-size:.82rem}
+.fy-card .price{display:flex;gap:6px;align-items:baseline}
+.fy-card .price small{font-size:.72rem}
+.fy-why{display:block;margin-top:4px;color:var(--green-d)!important;font-size:.76rem!important;line-height:1.3}
+.fy-why.warn{color:#B35A00!important}
+.fy-foot{display:block;margin-top:8px;color:var(--mute);font-size:.74rem;line-height:1.5}
+.fy-foot a{color:var(--orange-d);font-weight:700}
+.thumb .src.live{color:var(--green-d)}
+.thumb .src.cached{color:var(--blue)}
+.thumb .src.captured,.thumb .src.sample{color:#8A5A00}
+.fy-plan{display:flex;align-items:center;gap:8px;background:#E9F8F1;border-radius:14px;padding:10px 12px;margin-bottom:12px}
+.fy-plan span{flex:1;min-width:0}
+.fy-plan small{display:block;font-size:.62rem;font-weight:800;letter-spacing:.5px;color:var(--green-d)}
+.fy-plan b{display:block;font-size:.86rem;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fy-plan em{display:block;font-style:normal;font-size:.74rem;color:var(--ink2)}
+.fy-plan i{font-style:normal;color:var(--green-d);font-weight:800}
+.fy-nudge{margin:4px 16px 0;display:flex;align-items:center;gap:6px;background:#fff;border:1px dashed #F7B27A;border-radius:14px;padding:8px 6px 8px 10px}
+.fy-nudge a{display:flex;align-items:center;gap:10px;flex:1;text-decoration:none;color:inherit}
+.fy-nudge b{display:block;font-size:.88rem}
+.fy-nudge small{display:block;color:var(--mute);font-size:.76rem}
+.fy-nudge button{font-size:1.2rem;color:var(--mute);padding:4px 8px}
+.fy-show{margin:6px 16px 0;text-align:right}
+.route.fits{border-color:#9ED9C0}
+.route em.fit{display:inline-block;margin-left:6px;font-style:normal;font-size:.62rem;font-weight:800;letter-spacing:.3px;text-transform:uppercase;background:#E3F6EE;color:var(--green-d);padding:2px 6px;border-radius:5px;vertical-align:2px}
+
+/* Live availability on Pick cards */
+.livechk{display:block;font-size:.74rem;color:var(--green-d);margin:2px 0 4px}
+.livechk.no{color:var(--red)}
+.pick.off{opacity:.65}
+
+/* ClassSync */
+.cs .lead{margin-top:0}
+.cs-opts{display:flex;flex-direction:column;gap:10px}
+.cs-up{cursor:pointer}
+.cs-up.off{background:#C9CBD1;cursor:not-allowed}
+.cs-reading{display:flex;flex-direction:column;align-items:center;gap:6px;padding:28px 12px;text-align:center}
+.cs-reading small{color:var(--mute)}
+.cs-msgs{margin:0 0 10px;align-items:flex-start}
+.tt-edit{display:flex;flex-direction:column;gap:8px}
+.tt-row{display:grid;grid-template-columns:64px 1fr 1fr 28px;grid-template-areas:"day start end x" "course course room room";gap:6px;padding:8px;border-radius:12px;background:#F7F7FA}
+.tt-row.bad{background:#FFF1F1;outline:1px solid #F5B5BD}
+.tt-row select,.tt-row input{font:inherit;font-size:.86rem;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;min-width:0;width:100%;box-sizing:border-box}
+.tt-row [data-f=day]{grid-area:day}.tt-row [data-f=start]{grid-area:start}.tt-row [data-f=end]{grid-area:end}
+.tt-row [data-f=course]{grid-area:course}.tt-row [data-f=room]{grid-area:room}
+.tt-row .x-row{grid-area:x;font-size:1.2rem;color:var(--mute)}
+.tt-edit .ghostchip{align-self:flex-start}
+.tt-day{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.tt-day:first-of-type{border-top:0}
+.tt-day>b{width:36px;flex:none;font-size:.86rem}
+.tt-day>div{display:flex;flex-direction:column;gap:4px;font-size:.84rem}
+.tt-day i{font-style:normal;color:var(--mute);margin-right:6px;font-size:.78rem}
+.tt-day small{color:var(--mute)}
+.cs-seg{margin:6px 0 10px}
+.cs-seg button{flex:1;padding:8px 4px;border-radius:999px;font-weight:700;font-size:.8rem;color:var(--ink2)}
+.cs-seg button.on{background:#0E1116;color:#fff}
+.cs .card+.card{margin-top:10px}
+.cs .two-b{margin-top:12px}
+@media (min-width:600px){.tt-row{grid-template-columns:70px 110px 110px 1fr 90px 28px;grid-template-areas:"day start end course room x"}}
+.tt-row input[type=time]{padding:7px 4px;font-size:.8rem}
+.tt-row input[type=time]::-webkit-calendar-picker-indicator{display:none}
+
+/* Muskaan's story pop-up */
+.story-bg{z-index:80}
+.story{position:relative;background:#fff;border-radius:22px;width:min(360px,90vw);padding:20px 20px 16px;box-shadow:0 20px 60px rgba(0,0,0,.25);animation:storyIn .28s ease-out}
+@keyframes storyIn{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.story .x{position:absolute;right:12px;top:10px;font-size:1.4rem;color:var(--mute)}
+.story-top{display:flex;gap:14px;align-items:center}
+.story-top img{border-radius:50%;flex:none;box-shadow:0 0 0 3px #FFF1E6}
+.story-top small{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.3px;color:var(--orange-d);background:var(--peach);padding:3px 8px;border-radius:999px}
+.story-top h3{margin:6px 0 0;font-size:1.15rem;line-height:1.25}
+.story p{margin:14px 0 16px;font-size:.98rem;line-height:1.5;color:var(--ink2)}
+.story-foot{display:flex;align-items:center;justify-content:space-between}
+.story .dots{display:flex;gap:5px}
+.story .dots i{width:7px;height:7px;border-radius:50%;background:#E3E4E8}
+.story .dots i.done{background:#F7B27A}
+.story .dots i.on{background:var(--orange);width:18px;border-radius:4px}
+.story-go{background:var(--orange);color:#fff;font-weight:800;padding:9px 22px;border-radius:12px}
+.foot-gap{height:24px}
+
+/* Pay later: the mess bill */
+.billhead{display:flex;gap:14px;align-items:center;background:#F2FBF7;border:1px solid #CDEEDD;border-radius:16px;padding:14px 16px;margin:6px 0 12px}
+.billhead small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#1B8A5A}
+.billhead h2{margin:2px 0;font-size:1.6rem}
+.billhead span{display:block;font-size:.84rem;color:var(--mute)}
+.billline .d{flex:0 0 52px;font-size:.78rem;font-weight:700;color:var(--mute)}
+.billline .nm{flex:1;min-width:0}
+.billlink{color:inherit;text-decoration:none}
+.billlink>b:last-child{font-size:1.2rem;color:var(--mute)}
+.t tr.you td{background:#FFF8F2;font-weight:700}
+.t tr.tot td{font-weight:800;border-top:1.5px solid var(--line)}
+.paying.bill .ph-top b{color:#1B8A5A}
+.paying.bill .ring{border-color:#D6F2E4;border-left-color:#1B8A5A}
+.paying.bill p{max-width:280px;margin-left:auto;margin-right:auto}
+
+/* Start pop-up and the phone's Next button */
+.howto{display:flex;gap:12px;align-items:center;background:var(--peach);border-radius:14px;padding:10px 12px;margin:-4px 0 16px;font-size:.92rem;color:var(--ink2)}
+.howto .key{flex:none;display:inline-grid;place-items:center;min-width:38px;height:38px;padding:0 10px;border-radius:10px;background:#fff;border:1.5px solid #F3C9A8;box-shadow:0 2px 0 #F3C9A8;font-weight:800;font-size:1.1rem;color:var(--ink)}
+.howto .key.tap{background:var(--orange);border-color:var(--orange);box-shadow:none;color:#fff;font-size:.9rem}
+.story-next{position:fixed;z-index:70;right:max(16px,calc(50% - 224px));bottom:calc(80px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 18px;background:var(--orange);color:#fff;font:inherit;box-shadow:0 8px 24px rgba(252,94,20,.35);cursor:pointer}
+.story-next b{font-weight:800;font-size:1rem}.story-next span{font-size:1.3rem;line-height:1;font-weight:800}
+.story-next small{font-size:.75rem;font-weight:700;opacity:.85}
+.story-next:active{transform:scale(.96)}
+body:has(.sheet-bg:not(.story-bg)) .story-next{top:calc(12px + env(safe-area-inset-top));bottom:auto}
+body:has(.story-bg) .story-next{visibility:hidden}

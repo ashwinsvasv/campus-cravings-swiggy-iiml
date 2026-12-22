@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Muskaan">
+  <circle cx="60" cy="60" r="58" fill="#FFE3CC"/>
+  <!-- hair, back -->
+  <path d="M28 62c-2-26 12-42 32-42s34 16 32 42c-1 14 2 26 6 34H22c4-8 7-20 6-34z" fill="#2B1B17"/>
+  <!-- hoodie -->
+  <path d="M22 118c2-20 16-31 38-31s36 11 38 31z" fill="#FC8019"/>
+  <path d="M46 89l14 12 14-12" fill="none" stroke="#E46D07" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 99v12M65 99v12" stroke="#FFF8F2" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- neck and face -->
+  <rect x="52" y="76" width="16" height="14" rx="6" fill="#C98A64"/>
+  <ellipse cx="60" cy="58" rx="22" ry="25" fill="#D99B74"/>
+  <!-- fringe -->
+  <path d="M38 52c3-17 14-24 25-24 10 0 19 6 21 20-9-2-18-8-23-15-4 9-12 16-23 19z" fill="#2B1B17"/>
+  <!-- eyes, brows, cheeks, smile -->
+  <ellipse cx="51" cy="60" rx="3" ry="3.6" fill="#282C3F"/>
+  <ellipse cx="69" cy="60" rx="3" ry="3.6" fill="#282C3F"/>
+  <circle cx="52" cy="59" r="1" fill="#fff"/><circle cx="70" cy="59" r="1" fill="#fff"/>
+  <path d="M46 53q5-3 10 0M64 53q5-3 10 0" stroke="#2B1B17" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="45" cy="68" r="4" fill="#F28C8C" opacity=".45"/><circle cx="75" cy="68" r="4" fill="#F28C8C" opacity=".45"/>
+  <path d="M52 70q8 7 16 0" stroke="#7A3B2E" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- small earrings -->
+  <circle cx="38" cy="66" r="1.8" fill="#FFD166"/><circle cx="82" cy="66" r="1.8" fill="#FFD166"/>
+</svg>

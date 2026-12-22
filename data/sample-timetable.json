@@ -1,0 +1,117 @@
+{
+ "note": "IIM Lucknow PGP-I 2026-27, Section B, Term III (from the team's timetable). Sunday HVRC runs only in announced weeks, so it is left out.",
+ "classes": [
+  {
+   "id": "c1",
+   "day": "Mon",
+   "start": "10:45",
+   "end": "12:15",
+   "course": "Financial Management",
+   "room": "CR109"
+  },
+  {
+   "id": "c2",
+   "day": "Mon",
+   "start": "12:30",
+   "end": "14:00",
+   "course": "Management Information Systems",
+   "room": "CR109"
+  },
+  {
+   "id": "c3",
+   "day": "Tue",
+   "start": "10:45",
+   "end": "12:15",
+   "course": "Financial Management",
+   "room": "CR109"
+  },
+  {
+   "id": "c4",
+   "day": "Tue",
+   "start": "12:30",
+   "end": "14:00",
+   "course": "Management Information Systems",
+   "room": "CR109"
+  },
+  {
+   "id": "c5",
+   "day": "Wed",
+   "start": "10:45",
+   "end": "12:15",
+   "course": "Quantitative Analysis for Mgmt III",
+   "room": "CR109"
+  },
+  {
+   "id": "c6",
+   "day": "Wed",
+   "start": "12:30",
+   "end": "14:00",
+   "course": "Indian Economy",
+   "room": "CR109"
+  },
+  {
+   "id": "c7",
+   "day": "Wed",
+   "start": "15:00",
+   "end": "16:30",
+   "course": "Strategic Management I",
+   "room": "CR109"
+  },
+  {
+   "id": "c8",
+   "day": "Thu",
+   "start": "10:45",
+   "end": "12:15",
+   "course": "Quantitative Analysis for Mgmt III",
+   "room": "CR109"
+  },
+  {
+   "id": "c9",
+   "day": "Thu",
+   "start": "12:30",
+   "end": "14:00",
+   "course": "Human Resource Management",
+   "room": "CR109"
+  },
+  {
+   "id": "c10",
+   "day": "Thu",
+   "start": "15:00",
+   "end": "16:30",
+   "course": "Strategic Management I",
+   "room": "CR109"
+  },
+  {
+   "id": "c11",
+   "day": "Fri",
+   "start": "10:45",
+   "end": "12:15",
+   "course": "Human Resource Management",
+   "room": "CR109"
+  },
+  {
+   "id": "c12",
+   "day": "Fri",
+   "start": "12:30",
+   "end": "14:00",
+   "course": "Supply Chain Management",
+   "room": "CR109"
+  },
+  {
+   "id": "c13",
+   "day": "Sat",
+   "start": "10:45",
+   "end": "12:15",
+   "course": "Indian Economy",
+   "room": "CR109"
+  },
+  {
+   "id": "c14",
+   "day": "Sat",
+   "start": "12:30",
+   "end": "14:00",
+   "course": "Supply Chain Management",
+   "room": "CR109"
+  }
+ ]
+}
